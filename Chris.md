@@ -1,4 +1,3 @@
-“date, start time, end time, total time spent, task description"
 <table>
 <thead>
 <tr><th>Date</th><th>Start Time</th><th>End Time</th><th>Hours</th><th>Task Description</th><th>Total Hours</th>
@@ -6,20 +5,13 @@
 </thead>
 <tbody>
 <tr>
-<td>01/12/15<br />01/13/15</td>
-<td></td>
-<td></td>
-<td>1</td>
-<td>Communication with FFPAC and team</td>
-<td>1</td>
+<td>01/12/15<br />01/13/15</td><td></td><td></td><td>1</td><td>Communication with FFPAC and team</td><td>1</td>
 </tr>
 <tr>
-<td>01/15/15</td>
-<td>10:00</td>
-<td>11:00</td>
-<td>1</td>
-<td>Meeting with FFPAC to discuss project details</td>
-<td>2</td>
+<td>01/15/15</td><td>10:00</td><td>11:00</td><td>1</td><td>Meeting with FFPAC to discuss project details</td><td>2</td>
+</tr>
+<tr>
+<td>01/20/15</td><td>15:00</td><td>16:30</td><td>1.5</td><td>Setting up Wordpress framework and merging into master</td><td>3.5</td>
 </tr>
 <!--<tr>
 <td></td>
