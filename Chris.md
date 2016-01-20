@@ -13,6 +13,14 @@
 <td>Communication with FFPAC and team</td>
 <td>1</td>
 </tr>
+<tr>
+<td>01/15/15</td>
+<td>10:00</td>
+<td>11:00</td>
+<td>1</td>
+<td>Meeting with FFPAC to discuss project details</td>
+<td>2</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
