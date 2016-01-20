@@ -1,0 +1,25 @@
+“date, start time, end time, total time spent, task description"
+<table>
+<thead>
+<tr><th>Date</th><th>Start Time</th><th>End Time</th><th>Hours</th><th>Task Description</th><th>Total Hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01/12/15<br />01/13/15</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>Communication with FFPAC and team</td>
+<td>1</td>
+</tr>
+<!--<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>-->
+</tbody>
+</table>
