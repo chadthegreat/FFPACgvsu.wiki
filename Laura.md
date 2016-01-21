@@ -1,4 +1,4 @@
-# January 20, 2016    
+### January 20, 2016    
 Start Time:  12:30p.m.    
 End Time:  2:15p.m.   
 Total:  1.75 hours  
