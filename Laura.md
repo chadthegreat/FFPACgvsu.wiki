@@ -1,9 +1,23 @@
-### January 20, 2016    
-Start Time:  12:30p.m.    
-End Time:  2:15p.m.   
-Total:  1.75 hours  
-* Catching up on project requirements
-* Working on Prospectus
-* Reviewing past projects on IntelliJ that involved a web page with database
-* Basic organization
+<table>
+<thead>
+<tr><th>Date</th><th>Start Time</th><th>End Time</th><th>Hours</th><th>Task Description</th><th>Total Hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01/20/15</td><td>12:30</td><td>14:15</td><td>1.75</td><td>Working on Prospectus, Reviewing web apps</td><td>1.75</td>
+</tr>
+<tr>
+<td>01/20/15</td><td>16:30</td><td>17:30</td><td>1</td><td>Beginning the setup process</td><td>2.75</td>
+</tr>
+<!--<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>-->
+</tbody>
+</table>
 
