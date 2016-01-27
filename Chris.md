@@ -21,6 +21,14 @@
 <td>New WP theme for FFPAC, attempting to create koding.com site to host publicly.</td>
 <td>6.5</td>
 </tr>
+<tr>
+<td>01/26/2016</td>
+<td>16:30</td>
+<td>20:30</td>
+<td>4</td>
+<td>Getting everybody's AMP stacks and GIT setup / Showing how to perform git functions and edit the application.</td>
+<td>10.5</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
