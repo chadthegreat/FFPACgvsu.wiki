@@ -29,6 +29,22 @@
 <td>Getting everybody's AMP stacks and GIT setup / Showing how to perform git functions and edit the application.</td>
 <td>10.5</td>
 </tr>
+<tr>
+<td>01/27/2016</td>
+<td>17:00</td>
+<td>21:00</td>
+<td>4</td>
+<td>JavaScript and test data stored in session vars for validation. Setup cloud 9 server and installed application and database.</td>
+<td>14.5</td>
+</tr>
+<tr>
+<td>01/28/2016</td>
+<td>08:00</td>
+<td>10:00</td>
+<td>2</td>
+<td>Updating JavaScript to fix some bugs. Separated JavaScript from template page.</td>
+<td>16.5</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
