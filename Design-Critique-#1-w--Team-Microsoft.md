@@ -17,3 +17,9 @@ Questions asked:
 
 <b>How about adding keywords to quickly tag complaints for grouping?</b>
 <br />This is a little out of scope but given enough extra time this is a great idea we will consider
+
+Critiques from Team Microsoft:
+* Involve a ranking system amongst the rooms (either worst or best rooms) based off criteria
+* Better visual appearance to make it visually similar when compared to GVSU web pages
+* Have a list per classroom of renovations made to that specific room
+* Improve on the mobile friendly aspect of the application since the Walkthrough will be executed via mobile device
