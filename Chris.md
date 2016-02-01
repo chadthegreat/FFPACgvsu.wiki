@@ -45,6 +45,14 @@
 <td>Updating JavaScript to fix some bugs. Separated JavaScript from template page.</td>
 <td>16.5</td>
 </tr>
+<tr>
+<td>01/30/2016</td>
+<td>08:00</td>
+<td>10:00</td>
+<td>2</td>
+<td>Added New Complaint, Survey, and Walkthrough pages. Markup only.</td>
+<td>18.5</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
