@@ -14,3 +14,6 @@ Questions asked:
 
 <b>Who will be able to access the website and how will it be accessed?</b>
 <br />Only GV users, they will be registered with GV email addresses and verified through email.
+
+<b>How about adding keywords to quickly tag complaints for grouping?</b>
+<br />This is a little out of scope but given enough extra time this is a great idea we will consider
