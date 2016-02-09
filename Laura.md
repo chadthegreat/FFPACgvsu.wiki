@@ -11,7 +11,7 @@
 <td>01/20/15</td><td>16:30</td><td>17:30</td><td>1</td><td>Beginning the setup process</td><td>2.75</td>
 </tr>
 <tr>
-<td>01/26/15</td><td></td><td></td><td></td><td></td><td></td>
+<td>01/26/15</td><td>16:30</td><td>20:30</td><td>4</td><td>Meeting w/ team in regards to initial setup</td><td>6.75</td>
 <!--<tr>
 <td></td>
 <td></td>
