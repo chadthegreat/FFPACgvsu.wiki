@@ -53,6 +53,30 @@
 <td>Added New Complaint, Survey, and Walkthrough pages. Markup only.</td>
 <td>18.5</td>
 </tr>
+<tr>
+<td>02/12/2016</td>
+<td>18:00</td>
+<td>22:00</td>
+<td>4</td>
+<td>Designing database for rooms pending data from Laura P.</td>
+<td>22.5</td>
+</tr>
+<tr>
+<td>02/19/2016</td>
+<td>17:00</td>
+<td>21:30</td>
+<td>4.5</td>
+<td>Redesigning database and drawing out classes</td>
+<td>27</td>
+</tr>
+<tr>
+<td>02/23/2016</td>
+<td>10:00</td>
+<td>16:00</td>
+<td>6</td>
+<td>Testing classes for database</td>
+<td>33</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
