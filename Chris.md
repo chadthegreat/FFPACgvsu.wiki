@@ -73,9 +73,9 @@
 <td>02/23/2016</td>
 <td>10:00</td>
 <td>16:00</td>
-<td>6</td>
+<td>7</td>
 <td>Testing classes for database</td>
-<td>33</td>
+<td>34</td>
 </tr>
 <!--<tr>
 <td></td>
