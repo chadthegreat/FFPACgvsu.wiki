@@ -74,7 +74,7 @@
 <td>10:00</td>
 <td>16:00</td>
 <td>7</td>
-<td>Testing classes for database</td>
+<td>Testing classes for database (complaints, notes, campus, building, room)</td>
 <td>34</td>
 </tr>
 <!--<tr>
