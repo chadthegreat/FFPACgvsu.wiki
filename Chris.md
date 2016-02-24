@@ -81,9 +81,9 @@
 <td>02/24/2016</td>
 <td>08:00</td>
 <td>10:00</td>
-<td>2</td>
-<td>Added note entry / deleting and stylesheet modifications.</td>
-<td>36</td>
+<td>3</td>
+<td>Added note entry / deleting and stylesheet modifications. Also added toastr notifications.</td>
+<td>37</td>
 </tr>
 <!--<tr>
 <td></td>
