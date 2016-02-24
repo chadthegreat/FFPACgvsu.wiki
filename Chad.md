@@ -4,4 +4,9 @@
 |01/15/16|10:00am|11:00am| 1| Meeting with FFPAC to discuss project details| 2|
 |01/17/16|4:30pm|6:30pm| 2| Researched over webpage development stuff and brushed up on SQL| 4|
 |01/22/16|7:00pm|8:30pm| 1.5| Looked over CSS sheets and templates for the web page for a more professional feel| 5.5|
-|01/26/16|	4:30pm|	8:30pm|	4	| Went over getting the development tools set up with Chris and planned on where to go with project to ensure everyone was on the same page| 9.5|
+|01/26/16|4:30pm|8:30pm|4| Went over getting the development tools set up with Chris and planned on where to go with project to ensure everyone was on the same page| 9.5|
+|01/27/16|6:00pm|9:00pm| 3| Worked on Javascript with group and walked through process of setting up our Cloud 9 server| 12.5|
+|02/03/16|7:30pm|9:00pm| 1.5| Reviewed over Wordpress site and decided basic layout of front end| 14|
+|02/10/16|8:30pm|10:00pm| 1.5|Came up with basic tables for database since we do not have production data yet| 15.5|
+|02/22/16|2:00pm|2:30pm| 0.5| Met with Laura Pryzbytek to receive Allendale classroom database| 16|
+|02/23/16|4:30pm|9:30pm|5| Worked on Milestone 1, presentation, last minute revisions and updating group pages| 21|
