@@ -77,6 +77,14 @@
 <td>Testing classes for database (complaints, notes, campus, building, room)</td>
 <td>34</td>
 </tr>
+<tr>
+<td>02/24/2016</td>
+<td>08:00</td>
+<td>10:00</td>
+<td>2</td>
+<td>Added note entry / deleting and stylesheet modifications.</td>
+<td>36</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
