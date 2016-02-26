@@ -14,7 +14,16 @@
 <td>01/26/16</td><td>16:30</td><td>20:30</td><td>4</td><td>Meeting w/ team in regards to initial setup</td><td>6.75</td>
 </tr>
 <tr>
-<td>02/23/16</td><td>16:30</td><td>21:30</td><td>5</td><td>Worked on Milestone 1 and Presentation</td><td>11.75</td>
+<td>02/03/16</td><td>18:00</td><td>21:00</td><td>3</td><td>Reviewing Schemas and working on design doc</td><td>9.75</td>
+</tr>
+<tr>
+<td>02/22/16</td><td>18:00</td><td>22:00</td><td>4</td><td>Made an effort to work on the project with little success</td><td>13.75</td>
+</tr>
+<tr>
+<td>02/23/16</td><td>16:30</td><td>21:30</td><td>5</td><td>Worked on Milestone 1 and Presentation</td><td>19.75</td>
+</tr>
+<tr>
+<td>02/24/16</td><td>14:45</td><td>16:00</td><td>1.25</td><td>Preparing for presentation and paperwork review</td><td>21.00</td>
 <!--<tr>
 <td></td>
 <td></td>
