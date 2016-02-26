@@ -12,7 +12,9 @@
 </tr>
 <tr>
 <td>01/26/16</td><td>16:30</td><td>20:30</td><td>4</td><td>Meeting w/ team in regards to initial setup</td><td>6.75</td>
-<td>02/23/16</td><td>16:30</td><td>21:30</td><td>5</td><td>Worked on Miles</td><td>6.75</td>
+</tr>
+<tr>
+<td>02/23/16</td><td>16:30</td><td>21:30</td><td>5</td><td>Worked on Milestone 1 and Presentation</td><td>11.75</td>
 <!--<tr>
 <td></td>
 <td></td>
