@@ -10,3 +10,6 @@
 |02/10/16|8:30pm|10:00pm| 1.5|Came up with basic tables for database since we do not have production data yet| 15.5|
 |02/22/16|2:00pm|2:30pm| 0.5| Met with Laura Pryzbytek to receive Allendale classroom database| 16|
 |02/23/16|4:30pm|9:30pm|5| Worked on Milestone 1, presentation, last minute revisions and updating group pages| 21|
+|02/27/16|12:00pm|4:30pm|4.5|Committed to research on systems similar to ours and noted any features that were outstanding and reasonable for our group to accomplish. Looked over some Wordpress features and searched for any plugins we could take advantage of| 25.5|
+|02/28/16|5:30pm|7:00pm|1.5| Overviewed GVSU websites and got needed hex values and font styles for CSS revisions on our website. This is to cater to that GVSU theme. | 27|
+|03/03/16|7:00pm|8:00pm|1|Went over the notes from the meeting with FFPAC and outlined tasks for the group to delegate out and accomplish| 28|
