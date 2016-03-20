@@ -85,6 +85,22 @@
 <td>Added note entry / deleting and stylesheet modifications. Also added toastr notifications.</td>
 <td>37</td>
 </tr>
+<tr>
+<td>03/04/2016</td>
+<td>8:00</td>
+<td>9:00</td>
+<td>1</td>
+<td>Met with FFPAC to demonstrate application.</td>
+<td>38</td>
+</tr>
+<tr>
+<td>03/07/2016</td>
+<td>10:00</td>
+<td>12:30</td>
+<td>2.5</td>
+<td>Attempted to get FFPAC working on gvsu student account. MySQL authentication problem caused failure.</td>
+<td>40.5</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
