@@ -101,6 +101,22 @@
 <td>Attempted to get FFPAC working on gvsu student account. MySQL authentication problem caused failure.</td>
 <td>40.5</td>
 </tr>
+<tr>
+<td>03/19/2016</td>
+<td>11:00</td>
+<td>15:00</td>
+<td>4</td>
+<td>Worked with Chad to get into git and design change ideas.</td>
+<td>44.5</td>
+</tr>
+<tr>
+<td>03/20/2016</td>
+<td>15:30</td>
+<td>20:00</td>
+<td>4.5</td>
+<td>Finalized CSS changes, added attributes page, implemented survey link, removed redundant pages, other minor changes.</td>
+<td>49</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
