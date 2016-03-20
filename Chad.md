@@ -13,6 +13,7 @@
 |02/27/16|12:00pm|4:30pm|4.5|Committed to research on systems similar to ours and noted any features that were outstanding and reasonable for our group to accomplish. Looked over some Wordpress features and searched for any plugins we could take advantage of| 25.5|
 |02/28/16|5:30pm|7:00pm|1.5| Overviewed GVSU websites and got needed hex values and font styles for CSS revisions on our website. This is to cater to that GVSU theme. | 27|
 |03/03/16|7:00pm|8:00pm|1|Went over the notes from the meeting with FFPAC and outlined tasks for the group to delegate out and accomplish| 28|
+|03/04/16| 8:00am | 9:00am| 1 | Met with FFPAC and sat in their meeting discussing the project| 29|
 |03/06/16| - | -| - | Spring Break, out until 03/13/2016| 28|
-|03/15/16|8:00pm|9:00pm|1| Debugged weird issue with the foreach loop connecting to our database | 29|
-|03/19/16|4:30pm|8:00pm|3.5 | Committed to getting the GVSU theme applied to the site, ran over some more tasks and possible features to implement and worked on presentation for milestone 2| 32.5|
+|03/15/16|8:00pm|9:00pm|1| Debugged weird issue with the foreach loop connecting to our database | 30|
+|03/19/16|4:30pm|8:00pm|3.5 | Committed to getting the GVSU theme applied to the site, ran over some more tasks and possible features to implement and worked on presentation for milestone 2| 33.5|
