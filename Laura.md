@@ -34,10 +34,10 @@
 <td>03/14/16</td><td>12:30</td><td>14:30</td><td>2</td><td>Reviewed possible visual changes to project</td><td>26.50</td>
 </tr>
 <tr>
-<td>03/16/16</td><td>14:00</td><td>15:30</td><td>1.5</td><td>Came up with possible solutions of adding to database and working around troubles</td><td>28.00</td>
+<td>03/16/16</td><td>14:00</td><td>16:30</td><td>2.5</td><td>Came up with possible solutions of adding to database and working around issues</td><td>29.00</td>
 </tr>
 <tr>
-<td>03/20/16</td><td>16:00</td><td>20:00</td><td>4</td><td>Worked on Milestone 2 and Presentation</td><td>32.00</td>
+<td>03/20/16</td><td>16:00</td><td>20:00</td><td>4</td><td>Worked on Milestone 2 and Presentation</td><td>33.00</td>
 </tr>
 <!--<tr>
 <td></td>
