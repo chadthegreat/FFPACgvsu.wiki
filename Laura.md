@@ -25,10 +25,19 @@
 <tr>
 <td>02/24/16</td><td>14:45</td><td>16:00</td><td>1.25</td><td>Preparing for presentation and paperwork review</td><td>21.00</td>
 <tr>
-<td>03/04/16</td><td>7:30</td><td>9:00</td><td>1.5</td><td>Presenting to FFPAC Comm.</td><td>22.25</td>
+<td>03/04/16</td><td>7:30</td><td>9:00</td><td>1.5</td><td>Presenting to FFPAC Comm.</td><td>22.50</td>
 </tr>
 <tr>
-<td>03/20/16</td><td>16:00</td><td>20:00</td><td>4</td><td>Worked on Milestone 2 and Presentation</td><td>26.25</td>
+<td>03/05/16</td><td>13:00</td><td>15:00</td><td>2</td><td>Reviewed notes from FFPAC meeting and made adjustments of what it meant for project</td><td>24.50</td>
+</tr>
+<tr>
+<td>03/14/16</td><td>12:30</td><td>14:30</td><td>2</td><td>Reviewed possible visual changes to project</td><td>26.50</td>
+</tr>
+<tr>
+<td>03/16/16</td><td>14:00</td><td>15:30</td><td>1.5</td><td>Came up with possible solutions of adding to database and working around troubles</td><td>28.00</td>
+</tr>
+<tr>
+<td>03/20/16</td><td>16:00</td><td>20:00</td><td>4</td><td>Worked on Milestone 2 and Presentation</td><td>32.00</td>
 </tr>
 <!--<tr>
 <td></td>
