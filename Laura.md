@@ -24,6 +24,12 @@
 </tr>
 <tr>
 <td>02/24/16</td><td>14:45</td><td>16:00</td><td>1.25</td><td>Preparing for presentation and paperwork review</td><td>21.00</td>
+<tr>
+<td>03/04/16</td><td>7:30</td><td>9:00</td><td>1.5</td><td>Presenting to FFPAC Comm.</td><td>22.25</td>
+</tr>
+<tr>
+<td>03/20/16</td><td>16:00</td><td>20:00</td><td>4</td><td>Worked on Milestone 2 and Presentation</td><td>26.25</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
