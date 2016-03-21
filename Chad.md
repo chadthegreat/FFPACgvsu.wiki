@@ -14,8 +14,8 @@
 |02/28/16|5:30pm|7:00pm|1.5| Overviewed GVSU websites and got needed hex values and font styles for CSS revisions on our website. This is to cater to that GVSU theme. | 27|
 |03/03/16|7:00pm|8:00pm|1|Went over the notes from the meeting with FFPAC and outlined tasks for the group to delegate out and accomplish| 28|
 |03/04/16| 8:00am | 9:00am| 1 | Met with FFPAC and sat in their meeting discussing the project| 29|
-|03/06/16| - | -| - | Spring Break, out until 03/10/2016| 28|
-|03/11/16| 6:30pm | 7:30pm| 1 | Looked over more PHP and some ways to maybe parse our tables to change element colors based off their value in that cell | 29|
-|03/15/16|8:00pm|9:00pm|1| Debugged weird issue with the foreach loop connecting to our database | 31|
-|03/19/16|4:30pm|8:00pm|3.5 | Committed to getting the GVSU theme applied to the site, ran over some more tasks and possible features to implement and worked on presentation for milestone 2| 34.5|
-|03/20/16| 3:30pm| 10:00pm| 6.5| Worked on Milestone 2 documentation along with presentation for tomorrow. Made last minute changes to the site, moved CSS sheet and revised any extra features to ensure complete functionality| 41|
+|03/06/16| - | -| - | Spring Break, out until 03/10/2016| 29|
+|03/11/16| 6:30pm | 7:30pm| 1 | Looked over more PHP and some ways to maybe parse our tables to change element colors based off their value in that cell | 30|
+|03/15/16|8:00pm|9:00pm|1| Debugged weird issue with the foreach loop connecting to our database | 32|
+|03/19/16|4:30pm|8:00pm|3.5 | Committed to getting the GVSU theme applied to the site, ran over some more tasks and possible features to implement and worked on presentation for milestone 2| 35.5|
+|03/20/16| 3:30pm| 10:00pm| 6.5| Worked on Milestone 2 documentation along with presentation for tomorrow. Made last minute changes to the site, moved CSS sheet and revised any extra features to ensure complete functionality| 42|
