@@ -17,3 +17,4 @@
 |03/06/16| - | -| - | Spring Break, out until 03/13/2016| 28|
 |03/15/16|8:00pm|9:00pm|1| Debugged weird issue with the foreach loop connecting to our database | 30|
 |03/19/16|4:30pm|8:00pm|3.5 | Committed to getting the GVSU theme applied to the site, ran over some more tasks and possible features to implement and worked on presentation for milestone 2| 33.5|
+|03/20/16| 3:30pm| 9:00pm| 5.5| Worked on Milestone 2 documentation along with presentation for tomorrow. Made last minute changes to the site, moved CSS sheet and revised any extra features to ensure complete functionality| 39|
