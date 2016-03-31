@@ -112,10 +112,10 @@
 <tr>
 <td>03/20/2016</td>
 <td>15:30</td>
-<td>20:00</td>
-<td>4.5</td>
-<td>Finalized CSS changes, added attributes page, implemented survey link, removed redundant pages, other minor changes.</td>
-<td>49</td>
+<td>22:00</td>
+<td>6.5</td>
+<td>Finalized CSS changes, added attributes page, implemented survey link, removed redundant pages, other minor changes. Worked on Milestone #2 with the group.</td>
+<td>51</td>
 </tr>
 <tr>
 <td>03/22/2016</td>
@@ -123,7 +123,7 @@
 <td>16:00</td>
 <td>4</td>
 <td>Worked with Larry to get MySQL connection working. Installed FFPAC database on cis.gvsu.edu server.</td>
-<td>53</td>
+<td>55</td>
 </tr>
 <tr>
 <td>03/25/2016</td>
@@ -131,7 +131,7 @@
 <td>20:00</td>
 <td>2</td>
 <td>Installing FFPAC application again onto student account. Wordpress is working.</td>
-<td>55</td>
+<td>57</td>
 </tr>
 <!--<tr>
 <td></td>
