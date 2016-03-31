@@ -117,6 +117,14 @@
 <td>Finalized CSS changes, added attributes page, implemented survey link, removed redundant pages, other minor changes.</td>
 <td>49</td>
 </tr>
+<tr>
+<td>03/22/2016</td>
+<td>12:00</td>
+<td>16:00</td>
+<td>4</td>
+<td>Worked with Larry to get MySQL connection working. Installed FFPAC database on cis.gvsu.edu server.</td>
+<td>53</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
