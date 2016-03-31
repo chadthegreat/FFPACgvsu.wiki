@@ -125,6 +125,14 @@
 <td>Worked with Larry to get MySQL connection working. Installed FFPAC database on cis.gvsu.edu server.</td>
 <td>53</td>
 </tr>
+<tr>
+<td>03/25/2016</td>
+<td>18:00</td>
+<td>20:00</td>
+<td>2</td>
+<td>Installing FFPAC application again onto student account. Wordpress is working.</td>
+<td>55</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
