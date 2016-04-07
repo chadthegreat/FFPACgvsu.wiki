@@ -28,3 +28,5 @@
 |04/02/16| 7:00pm| 9:30pm| 2.5| Worked on MySql issues because the GV instance of site keeps failing| 56.5|
 |04/04/16| 6:30pm | 9:00pm | 2.5 | Worked on design documentation stuff| 59 |
 |04/05/16| 7:00pm | 8:30pm | 1.5 | Discussed with group the design document and made revisions| 60.5 |
+|04/06/16| 4:00pm| 5:00pm| 1 | Design critique with HP and TI| 61.5|
+|04/07/16| 6:00pm | 8:00pm| 2 | Worked on revising notes from meeting and putting onto Git| 63.5|
