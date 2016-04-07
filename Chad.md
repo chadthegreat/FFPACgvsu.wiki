@@ -19,3 +19,12 @@
 |03/15/16|8:00pm|9:00pm|1| Debugged weird issue with the foreach loop connecting to our database | 31|
 |03/19/16|4:30pm|8:00pm|3.5 | Committed to getting the GVSU theme applied to the site, ran over some more tasks and possible features to implement and worked on presentation for milestone 2| 34.5|
 |03/20/16| 3:30pm| 10:00pm| 6.5| Worked on Milestone 2 documentation along with presentation for tomorrow. Made last minute changes to the site, moved CSS sheet and revised any extra features to ensure complete functionality| 41|
+|03/22/16| 5:30pm | 7:30pm | 2 | Revised database entries for production data| 43|
+|03/24/16| 12:00pm | 2:00pm | 2 | Brainstormed more features and looked over notes 45|
+|03/27/16| 8:00pm | 9:00pm| 1 | Worked on PHP for site and looked at any plugins for assistance| 46|
+|03/28/16| 9:00pm | 10:30pm| 1.5 | Came up with revisions for SCSS on our site| 47.5|
+|03/30/16| 12:00pm | 3:30pm | 3.5 | Met with group to work on project together| 51|
+|04/01/16| 3:30pm | 6:30pm| 3 | Looked over other templates and web applications to get better layout options for our site| 54|
+|04/02/16| 7:00pm| 9:30pm| 2.5| Worked on MySql issues because the GV instance of site keeps failing| 56.5|
+|04/04/16| 6:30pm | 9:00pm | 2.5 | Worked on design documentation stuff| 59 |
+|04/05/16| 7:00pm | 8:30pm | 1.5 | Discussed with group the design document and made revisions| 60.5 |
