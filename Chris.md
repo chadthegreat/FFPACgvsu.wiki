@@ -25,6 +25,7 @@
 |04/05/16| 19:00 | 20:30 | 1.5 | Discussed with group the design document and made revisions| 70.5 |
 |04/06/16| 16:00| 17:00| 1 | Design critique with HP and TI| 71.5|
 |04/07/16| 18:00 | 20:00| 2 | Worked on revising notes from meeting and putting onto Git| 73.5|
+|04/10/16| 14:00 | 21:00| 7 | Implemented new features and worked on presentation documents| 80.5|
 <!--<tr>
 <td></td>
 <td></td>
