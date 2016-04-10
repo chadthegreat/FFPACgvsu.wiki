@@ -19,6 +19,12 @@
 |03/22/2016|12:00|16:00|4|Worked with Larry to get MySQL connection working. Installed FFPAC database on cis.gvsu.edu server.|55|
 |03/25/2016|18:00|20:00|2|Installing FFPAC application again onto student account. Wordpress is working.|57|
 |03/31/2016|10:00|14:00|4|Finally got a working site up. <a href="http://barnescode.com">DEMO SITE</a>|61|
+|04/01/16| 15:30 | 18:30| 3 | Looked over other templates and web applications to get better layout options for our site| 64|
+|04/02/16| 19:00| 21:30| 2.5| Worked on MySql issues because the GV instance of site keeps failing| 66.5|
+|04/04/16| 18:30 | 21:00 | 2.5 | Worked on design documentation stuff| 69 |
+|04/05/16| 19:00 | 20:30 | 1.5 | Discussed with group the design document and made revisions| 70.5 |
+|04/06/16| 16:00| 17:00| 1 | Design critique with HP and TI| 71.5|
+|04/07/16| 18:00 | 20:00| 2 | Worked on revising notes from meeting and putting onto Git| 73.5|
 <!--<tr>
 <td></td>
 <td></td>
