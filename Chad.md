@@ -30,3 +30,4 @@
 |04/05/16| 7:00pm | 8:30pm | 1.5 | Discussed with group the design document and made revisions| 60.5 |
 |04/06/16| 4:00pm| 5:00pm| 1 | Design critique with HP and TI| 61.5|
 |04/07/16| 6:00pm | 8:00pm| 2 | Worked on revising notes from meeting and putting onto Git| 63.5|
+|04/10/16| 2:00pm | 9:00pm| 7 | Worked on this project, implemented features and write ups for presentation| 70.5|
