@@ -49,10 +49,13 @@
 <td>04/05/16</td><td>10:00</td><td>12:00</td><td>2</td><td>Reviewed Milestone feedback and possible improvement</td><td>40.50</td>
 </tr>
 <tr>
-<td>04/05/16</td><td>09:00</td><td>14:00</td><td>5</td><td>Worked on poster for PCEC presentation</td><td>45.50</td>
+<td>04/05/16</td><td>19:00</td><td>20:30</td><td>1.5</td><td>Discussed with group design document and made revisions</td><td>42.00</td>
 </tr>
 <tr>
-<td>04/10/16</td><td>16:00</td><td>22:00</td><td>6</td><td>Worked on Milestone 3 and Presentation</td><td>51.50</td>
+<td>04/06/16</td><td>09:00</td><td>14:00</td><td>5</td><td>Worked on poster for PCEC presentation</td><td>47.00</td>
+</tr>
+<tr>
+<td>04/10/16</td><td>16:00</td><td>22:00</td><td>6</td><td>Worked on Milestone 3 and Presentation</td><td>53.00</td>
 </tr>
 <!--<tr>
 <td></td>
