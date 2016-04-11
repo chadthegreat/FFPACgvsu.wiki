@@ -43,13 +43,16 @@
 <td>03/25/16</td><td>14:00</td><td>16:00</td><td>2</td><td>Reviewed additional information sent</td><td>35.00</td>
 </tr>
 <tr>
-<td>04/05/16</td><td>10:00</td><td>12:00</td><td>2</td><td>Reviewed Milestone feedback and possible improvement</td><td>35.00</td>
+<td>03/30/16</td><td>12:00</td><td>15:30</td><td>3.5</td><td>Met with group</td><td>38.50</td>
 </tr>
 <tr>
-<td>04/05/16</td><td>09:00</td><td>14:00</td><td>5</td><td>Worked on poster for PCEC presentation</td><td>40.00</td>
+<td>04/05/16</td><td>10:00</td><td>12:00</td><td>2</td><td>Reviewed Milestone feedback and possible improvement</td><td>40.50</td>
 </tr>
 <tr>
-<td>04/10/16</td><td>16:00</td><td>22:00</td><td>6</td><td>Worked on Milestone 3 and Presentation</td><td>46.00</td>
+<td>04/05/16</td><td>09:00</td><td>14:00</td><td>5</td><td>Worked on poster for PCEC presentation</td><td>45.50</td>
+</tr>
+<tr>
+<td>04/10/16</td><td>16:00</td><td>22:00</td><td>6</td><td>Worked on Milestone 3 and Presentation</td><td>51.50</td>
 </tr>
 <!--<tr>
 <td></td>
