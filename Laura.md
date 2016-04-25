@@ -63,6 +63,12 @@
 <tr>
 <td>04/10/16</td><td>14:00</td><td>22:00</td><td>8</td><td>Worked on Milestone 3 and Presentation and implementation on project</td><td>61.00</td>
 </tr>
+<tr>
+<td>04/24/16</td><td>21:00</td><td>22:30</td><td>1.5</td><td>Worked Final Paper</td><td>62.50</td>
+</tr>
+<tr>
+<td>04/25/16</td><td>09:00</td><td>10:00</td><td>1</td><td>Worked Final Paper</td><td>63.50</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
