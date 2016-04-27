@@ -36,4 +36,6 @@
 |04/15/16| 6:00pm | 9:00pm| 3 | Researched plugins for application and how to use plugins on WordPress | 77.5 |
 |04/16/16| 7:00pm | 9:00pm| 2 | Group call on what the situation is going into finals week and project status|79.5|
 |04/17/16| 5:00pm | 9:00pm| 4 | Prepare for PCEC| 83.5 |
-|04/18/16| 9:00am | 12:00pm| 3 |PCEC presentation day| 86.5 |
+|04/25/16| 4:00pm | 10:00pm| 6 |Wrapped up project and attempted to get emails to work| 89.5 |
+|04/26/16| 2:00pm | 10:00pm| 8 |Created presentation, writeup and code, made video also| 97.5 |
+|04/27/16| 11:00am | 2:00pm| 3 |Got report printed out and finalized and configured portfolio| 100.5 |
