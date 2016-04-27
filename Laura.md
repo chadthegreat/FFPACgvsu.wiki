@@ -69,6 +69,12 @@
 <tr>
 <td>04/25/16</td><td>09:00</td><td>10:00</td><td>1</td><td>Worked Final Paper</td><td>63.50</td>
 </tr>
+<tr>
+<td>04/26/16</td><td>09:30</td><td>10:30</td><td>1</td><td>Purchasing possible folders for final paper.</td><td>64.50</td>
+</tr>
+<tr>
+<td>04/26/16</td><td>20:00</td><td>22:00</td><td>2</td><td>Worked Final Paper</td><td>66.50</td>
+</tr>
 <!--<tr>
 <td></td>
 <td></td>
