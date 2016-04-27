@@ -26,6 +26,15 @@
 |04/06/16| 16:00| 17:00| 1 | Design critique with HP and TI| 71.5|
 |04/07/16| 18:00 | 20:00| 2 | Worked on revising notes from meeting and putting onto Git| 73.5|
 |04/10/16| 14:00 | 21:00| 7 | Implemented new features and worked on presentation documents| 80.5|
+|04/12/16| 19:00 | 21:00| 2 | Reflected on feedback and noted anything that can be a quick fix| 82.5 |
+|04/14/16| 17:00 | 19:00| 2 | Testing of the application for bug fixes| 84.5 |
+|04/15/16| 18:00 | 21:00| 3 | Researched plugins for application and how to use plugins on WordPress | 87.5 |
+|04/16/16| 19:00 | 21:00| 2 | Group call on what the situation is going into finals week and project status| 89.5 |
+|04/17/16| 17:00 | 21:00| 4 | Prepare for PCEC| 93.5 |
+|04/18/16| 09:00 | 12:00| 3 |PCEC presentation day| 96.5 |
+|04/25/16| 16:00 | 22:00| 6 | Final paper and presentation / trying to get email notifications working | 102.5 |
+|04/26/16| 14:00 | 22:00| 8 | Continued working on paper and presentation | 110.5 |
+|04/27/16| 11:00 | 14:00| 3 | Buttoning up report and taking care of paperwork | 113.5 |
 <!--<tr>
 <td></td>
 <td></td>
